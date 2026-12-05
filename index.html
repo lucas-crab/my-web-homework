@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>破败之王 · 英雄联盟主题站 | 首页</title>
+<meta name="keywords" content="英雄联盟,破败之王,佛耶戈,英雄介绍,皮肤,背景故事">
+<meta name="description" content="新生实践课网页设计作品：以破败之王佛耶戈原画为背景的英雄联盟主题网站，共五个页面。">
+<link rel="stylesheet" href="style.css">
+
+<!-- 本页用到的三种样式表写法：
+     ① 外部样式表：上面这行 <link href="style.css">
+     ② 内联样式：本页 .section 与 .lead 上的 style 属性
+     ③ 内部样式表：在 web/story.html 的 <head> 里（破败时间带） -->
+</head>
+
+<body>
+
+<!-- ==================== 顶部导航 ==================== -->
+<header class="site-header">
+    <div class="wrap header-inner">
+        <div class="brand">
+            <img class="brand-logo" src="image/logo.png" alt="英雄联盟标志">
+            <span class="brand-name">破败之王 · 主题站<em>LEAGUE OF LEGENDS</em></span>
+        </div>
+        <nav class="main-nav">
+            <a href="index.html" class="on">首页</a>
+            <a href="web/champion.html">英雄介绍</a>
+            <a href="web/map.html">游戏地图</a>
+            <a href="web/skin.html">皮肤展示</a>
+            <a href="web/story.html">背景故事</a>
+            <a href="https://lol.qq.com/" class="nav-cta" target="_blank" rel="noopener">官方网站</a>
+        </nav>
+    </div>
+</header>
+
+<!-- ==================== 首屏：破败之王原画 ==================== -->
+<section class="hero">
+    <img class="hero-img" src="image/bg_viego.jpg" alt="破败之王 佛耶戈 原画">
+    <div class="hero-mask"></div>
+    <div class="wrap hero-inner">
+        <img class="hero-logo" src="image/logo.png" alt="英雄联盟标志">
+        <p class="hero-kicker">THE RUINED KING · 一位国王，一场执念</p>
+        <h1 class="hero-title">破败之王</h1>
+        <p class="hero-sub">他用一柄幽绿的王者之刃劈开了生死，也只为了找回一个人。<br>本站以佛耶戈的原画为背景，讲述这位国王与符文之地的故事。</p>
+        <div class="hero-btns">
+            <a class="btn btn-gold" href="web/champion.html">认识英雄</a>
+            <a class="btn btn-ghost" href="https://lol.qq.com/" target="_blank" rel="noopener">前往官方网站</a>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== 本站说明 ==================== -->
+<section class="section">
+    <div class="wrap">
+        <div class="section-head">
+            <p class="kicker">ABOUT THIS SITE</p>
+            <h2><span>◆</span>为什么以佛耶戈为主题</h2>
+            <div class="rule"></div>
+        </div>
+
+        <p class="lead">
+            《英雄联盟》中的 <strong>破败之王·佛耶戈</strong> 于 2021 年初登场。
+            他原本是远古王国卡玛维亚的国王，为了复活王后而引发"破败之咒"，
+            让整座王国与自己的灵魂一同崩坏。这个角色最吸引人的地方不是他的强度，
+            而是<strong>动机</strong>——他所做的一切，在他自己的逻辑里都是"为了爱"。
+        </p>
+
+        <div class="stat-row">
+            <div class="stat">
+                <p class="stat-num">2021<small>年</small></p>
+                <p class="stat-label">佛耶戈正式上线</p>
+            </div>
+            <div class="stat">
+                <p class="stat-num">3<small>位英雄</small></p>
+                <p class="stat-label">艾克 · 卡特琳娜 · 嘉文四世</p>
+            </div>
+            <div class="stat">
+                <p class="stat-num">2<small>款皮肤</small></p>
+                <p class="stat-label">斗魂觉醒 · 阿卡丽</p>
+            </div>
+            <div class="stat">
+                <p class="stat-num">5<small>个页面</small></p>
+                <p class="stat-label">首页与四个子栏目</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== 栏目导航 ==================== -->
+<section class="section section-alt">
+    <div class="wrap">
+        <div class="section-head">
+            <p class="kicker">EXPLORE</p>
+            <h2><span>◆</span>四个栏目，走进峡谷</h2>
+            <div class="rule"></div>
+        </div>
+
+        <div class="card-grid">
+            <a class="pagecard" href="web/champion.html">
+                <img class="pagecard-img" src="image/hero_ekko.jpg" alt="时间刺客 艾克 原画">
+                <div class="pagecard-body">
+                    <h3>英雄介绍</h3>
+                    <p>时间刺客艾克、不祥之刃卡特琳娜、德玛西亚皇子嘉文四世，三位英雄的定位与技能。</p>
+                    <span class="pagecard-more">进入栏目 →</span>
+                </div>
+            </a>
+
+            <a class="pagecard" href="web/map.html">
+                <img class="pagecard-img" src="image/map_summoner.jpg" alt="召唤师峡谷地图全景">
+                <div class="pagecard-body">
+                    <h3>游戏地图</h3>
+                    <p>召唤师峡谷的三条兵线与野区资源，以及节奏更快的嚎哭深渊。</p>
+                    <span class="pagecard-more">进入栏目 →</span>
+                </div>
+            </a>
+
+            <a class="pagecard" href="web/skin.html">
+                <img class="pagecard-img" src="image/skin_viego.jpg" alt="斗魂觉醒 佛耶戈 皮肤原画">
+                <div class="pagecard-body">
+                    <h3>皮肤展示</h3>
+                    <p>斗魂觉醒·佛耶戈与阿卡丽的霓虹造型，两种完全不同的美术语言。</p>
+                    <span class="pagecard-more">进入栏目 →</span>
+                </div>
+            </a>
+
+            <a class="pagecard" href="web/story.html">
+                <img class="pagecard-img" src="image/runeterra.jpg" alt="符文之地大陆地图">
+                <div class="pagecard-body">
+                    <h3>背景故事</h3>
+                    <p>破败之咒、暗影岛，以及符文之地上并立的十座城邦。</p>
+                    <span class="pagecard-more">进入栏目 →</span>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== 一点体会 ==================== -->
+<section class="section">
+    <div class="wrap">
+        <div class="section-head">
+            <p class="kicker">SPORTSMANSHIP</p>
+            <h2><span>◆</span>从游戏里能带走的三件事</h2>
+            <div class="rule"></div>
+        </div>
+
+        <div class="quote">
+            <p>"每一个让人记住的角色，背后都有一条讲得通的动机。"</p>
+            <cite>—— 写完这五个页面后最直接的一点体会</cite>
+        </div>
+
+        <div class="mini-grid">
+            <div class="mini">
+                <h4>讲配合</h4>
+                <p>打野的节奏、辅助的视野、上单的抗压，每个位置都有职责，缺一不可。</p>
+            </div>
+            <div class="mini">
+                <h4>守规则</h4>
+                <p>不用外挂、不挂机、不辱骂队友，是对手也是队友之间最基本的尊重。</p>
+            </div>
+            <div class="mini">
+                <h4>有节制</h4>
+                <p>合理安排游戏时间，把注意力留给课堂与作息，才是长久享受游戏的前提。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== 页脚 ==================== -->
+<footer class="site-footer">
+    <div class="wrap">
+        <p class="foot-title">破败之王 · 英雄联盟主题站</p>
+        <p>新生实践课 · 网页设计作业　|　全站共 5 个页面：首页、英雄介绍、游戏地图、皮肤展示、背景故事</p>
+        <p>站内文字为原创整理，仅用于课程学习与展示；页面图片取自 Riot Games 官方原画，版权归原公司所有，不作商业用途。</p>
+        <p>本站已提供通往 <a href="https://lol.qq.com/" target="_blank" rel="noopener">英雄联盟官方网站</a> 的链接。</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>背景故事 | 破败之王 · 英雄联盟主题站</title>
+<meta name="description" content="英雄联盟背景故事：符文之地大陆、破败之咒与暗影岛，以及并立的十座城邦。">
+<link rel="stylesheet" href="../style.css">
+
+<!-- ===== 内部样式表（只作用于本页）：破败之咒的四步时间带 ===== -->
+<style type="text/css">
+.ruin-band {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 36px;
+    border-top: 1px solid rgba(87, 224, 192, 0.25);
+}
+.ruin-step {
+    padding: 20px 18px 4px 0;
+    border-right: 1px dashed rgba(232, 228, 220, 0.16);
+    padding-right: 18px;
+}
+.ruin-step:last-child { border-right: 0; padding-right: 0; }
+.ruin-step span {
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    color: #57E0C0;
+    text-transform: uppercase;
+}
+.ruin-step h4 { margin: 9px 0 10px; font-size: 15px; font-weight: 600; color: #E8E4DC; }
+.ruin-step p { margin: 0; font-size: 13.5px; line-height: 1.8; color: #A4AEAA; }
+@media (max-width: 900px) {
+    .ruin-band { grid-template-columns: repeat(2, 1fr); }
+    .ruin-step:nth-child(2) { border-right: 0; }
+}
+@media (max-width: 620px) {
+    .ruin-band { grid-template-columns: 1fr; }
+    .ruin-step { border-right: 0; border-bottom: 1px dashed rgba(232, 228, 220, 0.16); padding-bottom: 18px; }
+    .ruin-step:last-child { border-bottom: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ==================== 顶部导航 ==================== -->
+<header class="site-header">
+    <div class="wrap header-inner">
+        <div class="brand">
+            <img class="brand-logo" src="../image/logo.png" alt="英雄联盟标志">
+            <span class="brand-name">破败之王 · 主题站<em>LEAGUE OF LEGENDS</em></span>
+        </div>
+        <nav class="main-nav">
+            <a href="../index.html">首页</a>
+            <a href="champion.html">英雄介绍</a>
+            <a href="map.html">游戏地图</a>
+            <a href="skin.html">皮肤展示</a>
+            <a href="story.html" class="on">背景故事</a>
+            <a href="https://lol.qq.com/" class="nav-cta" target="_blank" rel="noopener">官方网站</a>
+        </nav>
+    </div>
+</header>
+
+<!-- ==================== 页面标题 ==================== -->
+<section class="section" style="padding-bottom:0;">
+    <div class="wrap">
+        <div class="section-head">
+            <p class="kicker">RUNETERRA</p>
+            <h2><span>◆</span>背景故事</h2>
+            <div class="rule"></div>
+        </div>
+        <p class="lead">
+            英雄联盟的故事发生在一块名为 <strong>符文之地（Runeterra）</strong> 的大陆上。
+            它不是一张统一的王国地图，而是由多个性格完全不同的城邦并立而成：
+            有的崇尚纪律，有的崇尚力量，有的沉浸在科技，有的被魔法与诅咒缠绕。
+        </p>
+    </div>
+</section>
+
+<!-- ==================== 大陆 ==================== -->
+<section class="section">
+    <div class="wrap">
+        <div class="split">
+            <figure class="figure">
+                <img src="../image/runeterra.jpg" alt="符文之地大陆地图">
+                <figcaption>符文之地 · 瓦洛兰大陆地图</figcaption>
+            </figure>
+
+            <div class="text">
+                <p class="block-sub">THE WORLD</p>
+                <h3 class="block-title">一块大陆，十座城邦</h3>
+                <p>
+                    符文之地的设定并不是一开始就写好的。早期游戏只把英雄当作可选的"角色"，
+                    后来官方才逐步用一个又一个城邦故事，把每位英雄的家庭、立场与选择补全，
+                    让他们从技能说明里的名字，变成有前因后果的人物。
+                </p>
+                <p>
+                    因此读这些故事时会发现，几乎没有绝对的好人与坏人：
+                    <strong>德玛西亚的秩序</strong>与<strong>诺克萨斯的力量</strong>，
+                    <strong>皮尔特沃夫的繁荣</strong>与<strong>祖安的代价</strong>，
+                    各自成立，也各自有问题。这种"没有标准答案"的设定，正是它吸引人的地方。
+                </p>
+                <div class="tags">
+                    <span class="tag">符文之地</span>
+                    <span class="tag">多城邦并立</span>
+                    <span class="tag">英雄群像</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== 破败之咒 ==================== -->
+<section class="section section-alt">
+    <div class="wrap">
+        <div class="section-head">
+            <p class="kicker">THE RUINATION</p>
+            <h2><span>◆</span>破败之咒：一位国王的执念</h2>
+            <div class="rule"></div>
+        </div>
+
+        <div class="quote">
+            <p>"他并不是想要毁灭世界，他只是想要一个人回来。"</p>
+            <cite>—— 关于佛耶戈的动机</cite>
+        </div>
+
+        <!-- 内联样式：这一段的间距直接写在标签的 style 属性里 -->
+        <p class="lead" style="margin-top:32px;">
+            佛耶戈是远古王国<strong>卡玛维亚</strong>的国王。王后伊索尔德被毒刃所伤、不治而亡后，
+            他动用了禁忌的复活之术，试图把爱人强行带回人间。
+            咒术最终失控——<strong>破败之咒</strong>席卷了整座王国，
+            城市、森林与他的臣民一同被侵蚀，那片土地后来成了人们口中的<strong>暗影岛</strong>。
+        </p>
+
+        <!-- 下面这一段是本页独有的结构，样式写在 <head> 的内部样式表里 -->
+        <div class="ruin-band">
+            <div class="ruin-step">
+                <span>01 起因</span>
+                <h4>王后遇刺</h4>
+                <p>伊索尔德被毒刃所伤、不治而亡。这是整段故事唯一的起点。</p>
+            </div>
+            <div class="ruin-step">
+                <span>02 选择</span>
+                <h4>禁忌复活</h4>
+                <p>佛耶戈动用被禁止的复活之术，想把爱人强行带回人间。</p>
+            </div>
+            <div class="ruin-step">
+                <span>03 失控</span>
+                <h4>咒术反噬</h4>
+                <p>咒术没能带回她，反而让整座王国与无数臣民一同崩坏。</p>
+            </div>
+            <div class="ruin-step">
+                <span>04 余波</span>
+                <h4>暗影岛</h4>
+                <p>那片土地成了暗影岛，破败沿海岸蔓延，成为多线故事共同的阴影。</p>
+            </div>
+        </div>
+
+        <div class="mini-grid">
+            <div class="mini">
+                <h4>起点</h4>
+                <p>爱人之死。这是他全部行为的出发点，也是这个角色最难被简单评判的原因。</p>
+            </div>
+            <div class="mini">
+                <h4>代价</h4>
+                <p>为了一个人，他赔上了一整个王国，以及无数与自己无关的生命。</p>
+            </div>
+            <div class="mini">
+                <h4>延续</h4>
+                <p>破败并未终结。它沿着符文之地的海岸蔓延，成为多个故事线共同的阴影。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== 六座城邦 ==================== -->
+<section class="section">
+    <div class="wrap">
+        <div class="section-head">
+            <p class="kicker">REGIONS</p>
+            <h2><span>◆</span>六座城邦，六种立场</h2>
+            <div class="rule"></div>
+        </div>
+
+        <div class="mini-grid">
+            <div class="mini">
+                <h4>德玛西亚</h4>
+                <p>以正义与纪律立国的人类王国，重视荣誉与秩序，对魔法长期持压制态度。代表英雄：嘉文四世、盖伦。</p>
+            </div>
+            <div class="mini">
+                <h4>诺克萨斯</h4>
+                <p>信奉力量的军事强国，不问出身，只论实力。它被视为侵略者，却也让无数底层者获得了上升机会。</p>
+            </div>
+            <div class="mini">
+                <h4>艾欧尼亚</h4>
+                <p>与自然和灵性共处的东方岛国，曾遭诺克萨斯入侵。均衡教派、影流等组织在此并存。</p>
+            </div>
+            <div class="mini">
+                <h4>皮尔特沃夫</h4>
+                <p>被称为"进步之城"的科技都会，海克斯科技的发源地，繁华之下依赖着下方的祖安。</p>
+            </div>
+            <div class="mini">
+                <h4>祖安</h4>
+                <p>位于皮城之下的地下城，炼金、工业与污染交织，艾克正是在这样的街头长大。</p>
+            </div>
+            <div class="mini">
+                <h4>暗影岛</h4>
+                <p>被破败之咒笼罩的群岛，佛耶戈的王国故地，与生者的世界长期对立。</p>
+            </div>
+        </div>
+
+        <table class="spec">
+            <caption>表 1　其他常被提到的地区</caption>
+            <tr>
+                <th>地区</th>
+                <th>关键词</th>
+                <th>简述</th>
+            </tr>
+            <tr>
+                <td>弗雷尔卓德</td>
+                <td>冰雪 · 部落</td>
+                <td>极北的苦寒之地，多个部族长期为统一而争斗</td>
+            </tr>
+            <tr>
+                <td>比尔吉沃特</td>
+                <td>港口 · 赏金</td>
+                <td>没有法度的港口城邦，海盗与赏金猎人的聚集地</td>
+            </tr>
+            <tr>
+                <td>恕瑞玛</td>
+                <td>沙漠 · 飞升</td>
+                <td>古老帝国，曾有飞升者守护，如今只剩遗迹与传说</td>
+            </tr>
+            <tr>
+                <td>巨神峰</td>
+                <td>高山 · 星灵</td>
+                <td>大陆最高的山脉，传说中星灵在此降临</td>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<!-- ==================== 页脚 ==================== -->
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="pager">
+            <div class="pager-left">
+                <a href="../index.html">← 返回首页</a>
+                <a href="skin.html">← 上一页：皮肤展示</a>
+            </div>
+            <a href="https://lol.qq.com/" target="_blank" rel="noopener">前往英雄联盟官方网站 ↗</a>
+        </div>
+        <p class="foot-title">破败之王 · 英雄联盟主题站 · 背景故事</p>
+        <p>内容为原创整理，仅用于课程学习与展示；图片来源 Riot Games 官方原画，版权归原公司所有。</p>
+    </div>
+</footer>
+
+</body>
+</html>
